@@ -1,0 +1,17 @@
+# Executables
+*.exe
+*.out
+*.o
+
+# VSCode metadata
+.vscode/
+
+# Python virtual environment
+.venv/
+
+# Build artifacts
+/build/
+/dist/
+
+# PDF files
+*.pdf
